@@ -1,0 +1,70 @@
+{
+  "expo": {
+    "name": "LifeSet",
+    "slug": "lifeset",
+    "version": "2.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icons/logo.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/icons/logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.app.lifeset",
+      "googleServicesFile": "./GoogleService-Info.plist",
+      "infoPlist": {
+        "NSContactsUsageDescription": "Allow LifeSet to access your contacts to invite friends."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icons/logo.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.app.lifeset",
+      "versionCode": 33,
+      "googleServicesFile": "./google-services.json",
+      "permissions": [
+        "INTERNET",
+        "ACCESS_NETWORK_STATE",
+        "READ_CONTACTS",
+        "WRITE_EXTERNAL_STORAGE",
+        "READ_EXTERNAL_STORAGE"
+      ],
+      "statusBar": {
+        "barStyle": "dark-content",
+        "backgroundColor": "#ffffff"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/icons/logo.png",
+          "color": "#ffffff"
+        }
+      ],
+      [
+        "expo-contacts",
+        {
+          "contactsPermission": "Allow LifeSet to access your contacts to invite friends."
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "b4b97e99-42e0-4d8c-88e1-02fac273b187"
+      }
+    },
+    "owner": "advait_singh"
+  }
+}
